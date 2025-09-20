@@ -19,7 +19,7 @@ function App() {
       <li>Arte</li>
       <li>Musica</li>
     </ol>
-    <img src="/imagen_bonita.avif" alt="Imagen bonita" width="300" />
+    <img src="/imagen_bonita.avif" className="logo" alt="Imagen bonita"/>
 
     <p>
           Ir a <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">Google</a>
